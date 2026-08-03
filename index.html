@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Md. Sadikul Amin Sadman — NLP, LLM &amp; CV Researcher</title>
+        <meta
+            name="description"
+            content="Md. Sadikul Amin Sadman — Computer Science graduate from Dhaka, Bangladesh. Research in natural language processing, large language models, and computer vision."
+        />
+        <meta name="author" content="Md. Sadikul Amin Sadman" />
+
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:title"
+            content="Md. Sadikul Amin Sadman — NLP, LLM &amp; CV Researcher"
+        />
+        <meta
+            property="og:description"
+            content="I build systems that understand language. NLP, LLMs, and CV research from Dhaka, Bangladesh."
+        />
+        <meta
+            property="og:image"
+            content="https://avatars.githubusercontent.com/u/66502072?v=4"
+        />
+
+        <link
+            rel="icon"
+            href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20rx='15'%20fill='%2314142b'/><text%20x='32'%20y='42'%20text-anchor='middle'%20font-family='Georgia%2CTimes%20New%20Roman%2Cserif'%20font-size='40'%20fill='%235ee0b4'>S</text><rect%20x='17'%20y='48'%20width='30'%20height='3.5'%20rx='1.75'%20fill='%235ee0b4'%20opacity='0.5'/></svg>"
+        />
+        <meta name="theme-color" content="#14142b" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+Bengali:wght@400;500&display=swap"
+            rel="stylesheet"
+        />
+
+        <style>
+            :root {
+                --ink: #14142b;
+                --ink-2: #1c1c3d;
+                --ink-3: #262650;
+                --paper: #ece9f4;
+                --muted: #9a97b8;
+                --jade: #5ee0b4;
+                --amber: #f5a65b;
+                --line: rgba(154, 151, 184, 0.18);
+
+                --display: "Fraunces", Georgia, serif;
+                --body:
+                    "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif;
+                --mono: "JetBrains Mono", ui-monospace, monospace;
+                --bangla: "Noto Serif Bengali", serif;
+
+                --wrap: 1080px;
+                --gap: clamp(4.5rem, 11vw, 8.5rem);
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                margin: 0;
+                background: var(--ink);
+                color: var(--paper);
+                font-family: var(--body);
+                font-size: 17px;
+                line-height: 1.65;
+                -webkit-font-smoothing: antialiased;
+            }
+
+            /* very quiet ambient wash, no pattern */
+            body::before {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background:
+                    radial-gradient(
+                        60rem 40rem at 78% -10%,
+                        rgba(94, 224, 180, 0.09),
+                        transparent 60%
+                    ),
+                    radial-gradient(
+                        50rem 40rem at 5% 8%,
+                        rgba(245, 166, 91, 0.06),
+                        transparent 60%
+                    );
+                pointer-events: none;
+                z-index: 0;
+            }
+
+            .wrap {
+                width: min(100% - 2.5rem, var(--wrap));
+                margin-inline: auto;
+                position: relative;
+                z-index: 1;
+            }
+
+            a {
+                color: inherit;
+            }
+
+            :focus-visible {
+                outline: 2px solid var(--jade);
+                outline-offset: 3px;
+                border-radius: 2px;
+            }
+
+            .eyebrow {
+                font-family: var(--mono);
+                font-size: 0.7rem;
+                letter-spacing: 0.16em;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin: 0 0 1.5rem;
+                display: flex;
+                align-items: center;
+                gap: 0.85rem;
+            }
+            .eyebrow::after {
+                content: "";
+                flex: 1;
+                height: 1px;
+                background: var(--line);
+            }
+
+            h2.sec-title {
+                font-family: var(--display);
+                font-weight: 400;
+                font-size: clamp(1.9rem, 4vw, 2.6rem);
+                line-height: 1.15;
+                letter-spacing: -0.015em;
+                margin: 0 0 2.75rem;
+            }
+
+            /* ---------- nav ---------- */
+            .nav {
+                position: sticky;
+                top: 0;
+                z-index: 20;
+                backdrop-filter: blur(14px);
+                background: rgba(20, 20, 43, 0.72);
+                border-bottom: 1px solid var(--line);
+            }
+            .nav-in {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                height: 60px;
+            }
+            .nav-mark {
+                font-family: var(--mono);
+                font-size: 0.78rem;
+                letter-spacing: 0.1em;
+                color: var(--paper);
+                text-decoration: none;
+            }
+            .nav-mark span {
+                color: var(--jade);
+            }
+            .nav-links {
+                display: flex;
+                gap: 1.25rem;
+            }
+            .nav-links a {
+                font-family: var(--mono);
+                font-size: 0.72rem;
+                letter-spacing: 0.09em;
+                text-transform: uppercase;
+                color: var(--muted);
+                text-decoration: none;
+                transition: color 0.18s ease;
+            }
+            .nav-links a:hover {
+                color: var(--jade);
+            }
+            @media (max-width: 860px) {
+                .nav-links {
+                    display: none;
+                }
+            }
+
+            /* ---------- hero: the tokenizer ---------- */
+            .hero {
+                padding: clamp(4rem, 10vw, 7.5rem) 0 var(--gap);
+            }
+
+            .hero-name {
+                font-family: var(--display);
+                font-weight: 300;
+                font-size: clamp(2.1rem, 6.2vw, 4.1rem);
+                line-height: 1.04;
+                letter-spacing: -0.03em;
+                margin: 0 0 0.35rem;
+            }
+            .hero-name em {
+                font-style: italic;
+                font-weight: 400;
+            }
+
+            .hero-role {
+                font-family: var(--mono);
+                font-size: 0.76rem;
+                letter-spacing: 0.13em;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin: 0 0 3.25rem;
+            }
+
+            .tok-label {
+                font-family: var(--mono);
+                font-size: 0.68rem;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin: 0 0 1rem;
+            }
+
+            .tokens {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.3rem 0.28rem;
+                font-family: var(--display);
+                font-size: clamp(1.5rem, 4.4vw, 2.9rem);
+                font-weight: 400;
+                line-height: 1.35;
+                letter-spacing: -0.015em;
+                margin: 0 0 1.1rem;
+                padding: 0;
+                list-style: none;
+            }
+            .tokens li {
+                padding: 0.06em 0.3em;
+                border-radius: 5px;
+                background: rgba(94, 224, 180, 0.1);
+                box-shadow: inset 0 -1px 0 rgba(94, 224, 180, 0.28);
+                opacity: 0;
+                transform: translateY(0.35em);
+                animation: tokIn 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+                transition:
+                    background 0.2s ease,
+                    box-shadow 0.2s ease;
+            }
+            .tokens li:nth-child(even) {
+                background: rgba(94, 224, 180, 0.055);
+            }
+            .tokens:hover li {
+                background: rgba(94, 224, 180, 0.05);
+                box-shadow: inset 0 -1px 0 rgba(94, 224, 180, 0.14);
+            }
+            .tokens li:hover {
+                background: rgba(94, 224, 180, 0.22);
+                box-shadow: inset 0 -1px 0 var(--jade);
+            }
+            @keyframes tokIn {
+                to {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
+
+            .tok-meta {
+                font-family: var(--mono);
+                font-size: 0.7rem;
+                color: var(--muted);
+                margin: 0 0 2rem;
+                letter-spacing: 0.05em;
+            }
+            .tok-meta b {
+                color: var(--jade);
+                font-weight: 500;
+            }
+
+            .echo {
+                border-left: 2px solid rgba(245, 166, 91, 0.5);
+                padding: 0.15rem 0 0.15rem 1.1rem;
+                margin: 0 0 2.5rem;
+                max-width: 44ch;
+            }
+            .echo p {
+                font-family: var(--bangla);
+                font-size: 1.12rem;
+                line-height: 1.8;
+                margin: 0;
+                color: var(--paper);
+            }
+
+            .lead {
+                max-width: 62ch;
+                color: var(--muted);
+                font-size: 1.02rem;
+                line-height: 1.75;
+                margin: 0 0 2.5rem;
+            }
+            .lead strong {
+                color: var(--paper);
+                font-weight: 500;
+            }
+
+            .actions {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.6rem;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                font-family: var(--mono);
+                font-size: 0.75rem;
+                letter-spacing: 0.06em;
+                text-decoration: none;
+                padding: 0.72rem 1.15rem;
+                border-radius: 7px;
+                border: 1px solid var(--line);
+                color: var(--paper);
+                transition:
+                    border-color 0.18s ease,
+                    color 0.18s ease,
+                    background 0.18s ease,
+                    transform 0.18s ease;
+            }
+            .btn:hover {
+                border-color: var(--jade);
+                color: var(--jade);
+                transform: translateY(-1px);
+            }
+            .btn.primary {
+                background: var(--jade);
+                border-color: var(--jade);
+                color: #0d2a22;
+                font-weight: 500;
+            }
+            .btn.primary:hover {
+                background: #7ceac5;
+                border-color: #7ceac5;
+                color: #0d2a22;
+            }
+
+            /* ---------- reveal on scroll ---------- */
+            .rv {
+                opacity: 0;
+                transform: translateY(18px);
+                transition:
+                    opacity 0.6s ease,
+                    transform 0.6s ease;
+            }
+            .rv.in {
+                opacity: 1;
+                transform: none;
+            }
+
+            section {
+                padding-bottom: var(--gap);
+            }
+
+            /* ---------- publications ---------- */
+            .pub {
+                display: grid;
+                grid-template-columns: 5.5rem 1fr;
+                gap: 1.5rem;
+                padding: 1.85rem 0;
+                border-top: 1px solid var(--line);
+            }
+            .pub:last-of-type {
+                border-bottom: 1px solid var(--line);
+            }
+            .pub-year {
+                font-family: var(--mono);
+                font-size: 0.75rem;
+                color: var(--muted);
+                padding-top: 0.35rem;
+            }
+            .pub-title {
+                font-family: var(--display);
+                font-weight: 400;
+                font-size: clamp(1.1rem, 2.1vw, 1.4rem);
+                line-height: 1.35;
+                margin: 0 0 0.5rem;
+                letter-spacing: -0.01em;
+            }
+            .pub-venue {
+                margin: 0 0 0.85rem;
+                color: var(--muted);
+                font-size: 0.94rem;
+            }
+            .pub-venue em {
+                color: var(--paper);
+                font-style: normal;
+            }
+            .pill {
+                display: inline-block;
+                font-family: var(--mono);
+                font-size: 0.63rem;
+                letter-spacing: 0.13em;
+                text-transform: uppercase;
+                padding: 0.3rem 0.6rem;
+                border-radius: 100px;
+                border: 1px solid;
+            }
+            .pill.pub-ok {
+                color: var(--jade);
+                border-color: rgba(94, 224, 180, 0.4);
+                background: rgba(94, 224, 180, 0.07);
+            }
+            .pill.pub-wip {
+                color: var(--amber);
+                border-color: rgba(245, 166, 91, 0.4);
+                background: rgba(245, 166, 91, 0.07);
+            }
+            @media (max-width: 640px) {
+                .pub {
+                    grid-template-columns: 1fr;
+                    gap: 0.6rem;
+                }
+                .pub-year {
+                    padding-top: 0;
+                }
+            }
+
+            /* ---------- projects ---------- */
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 1rem;
+            }
+            .card {
+                display: block;
+                text-decoration: none;
+                background: var(--ink-2);
+                border: 1px solid var(--line);
+                border-radius: 12px;
+                padding: 1.6rem 1.5rem 1.4rem;
+                transition:
+                    border-color 0.2s ease,
+                    transform 0.2s ease,
+                    background 0.2s ease;
+            }
+            .card:hover {
+                border-color: rgba(94, 224, 180, 0.45);
+                background: var(--ink-3);
+                transform: translateY(-3px);
+            }
+            .card h3 {
+                font-family: var(--display);
+                font-weight: 400;
+                font-size: 1.22rem;
+                margin: 0 0 0.55rem;
+                letter-spacing: -0.01em;
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 1rem;
+            }
+            .card h3 .arw {
+                font-family: var(--mono);
+                font-size: 0.85rem;
+                color: var(--muted);
+                transition:
+                    color 0.2s ease,
+                    transform 0.2s ease;
+            }
+            .card:hover h3 .arw {
+                color: var(--jade);
+                transform: translateX(3px);
+            }
+            .card p {
+                margin: 0 0 1.1rem;
+                color: var(--muted);
+                font-size: 0.93rem;
+                line-height: 1.6;
+            }
+            .stack {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.35rem;
+            }
+            .stack span {
+                font-family: var(--mono);
+                font-size: 0.66rem;
+                letter-spacing: 0.05em;
+                color: var(--muted);
+                border: 1px solid var(--line);
+                padding: 0.22rem 0.5rem;
+                border-radius: 5px;
+            }
+
+            /* ---------- toolkit ---------- */
+            .kit {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 2.25rem 2.5rem;
+            }
+            .kit h4 {
+                font-family: var(--mono);
+                font-size: 0.68rem;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: var(--jade);
+                font-weight: 500;
+                margin: 0 0 0.85rem;
+                padding-bottom: 0.7rem;
+                border-bottom: 1px solid var(--line);
+            }
+            .kit p {
+                margin: 0;
+                color: var(--paper);
+                font-size: 0.95rem;
+                line-height: 1.9;
+            }
+
+            /* ---------- education ---------- */
+            .edu-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 0 2.5rem;
+            }
+            .edu {
+                padding: 1.35rem 0 0;
+                border-top: 1px solid var(--line);
+            }
+            .edu-when {
+                font-family: var(--mono);
+                font-size: 0.72rem;
+                letter-spacing: 0.1em;
+                color: var(--jade);
+                margin: 0 0 0.6rem;
+            }
+            .edu h4 {
+                font-family: var(--display);
+                font-weight: 400;
+                font-size: 1.12rem;
+                line-height: 1.3;
+                margin: 0 0 0.35rem;
+            }
+            .edu p {
+                margin: 0;
+                color: var(--muted);
+                font-size: 0.9rem;
+            }
+            .edu .score {
+                font-family: var(--mono);
+                color: var(--paper);
+                font-size: 0.82rem;
+                margin-top: 0.5rem;
+            }
+
+            ul.wins {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+                gap: 0 3rem;
+            }
+            ul.wins li {
+                padding: 0.8rem 0 0.8rem 1.4rem;
+                position: relative;
+                font-size: 0.94rem;
+                line-height: 1.55;
+                color: var(--paper);
+                border-top: 1px solid var(--line);
+            }
+            ul.wins li::before {
+                content: "—";
+                position: absolute;
+                left: 0;
+                top: 0.8rem;
+                color: var(--jade);
+                font-family: var(--mono);
+                font-size: 0.8rem;
+            }
+            ul.wins li span {
+                color: var(--muted);
+            }
+
+            /* ---------- contact ---------- */
+            .contact {
+                text-align: left;
+            }
+            .contact-line {
+                font-family: var(--display);
+                font-weight: 300;
+                font-size: clamp(1.7rem, 4.6vw, 3rem);
+                line-height: 1.2;
+                letter-spacing: -0.025em;
+                margin: 0 0 2rem;
+                max-width: 20ch;
+            }
+            .contact-line a {
+                color: var(--jade);
+                text-decoration: none;
+                border-bottom: 1px solid rgba(94, 224, 180, 0.35);
+            }
+            .contact-line a:hover {
+                border-bottom-color: var(--jade);
+            }
+
+            footer {
+                border-top: 1px solid var(--line);
+                padding: 2rem 0 3rem;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1rem;
+                justify-content: space-between;
+                font-family: var(--mono);
+                font-size: 0.7rem;
+                color: var(--muted);
+                letter-spacing: 0.05em;
+            }
+            footer a {
+                color: var(--muted);
+                text-decoration: none;
+            }
+            footer a:hover {
+                color: var(--jade);
+            }
+            .foot-links {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.4rem;
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+                *,
+                *::before,
+                *::after {
+                    animation-duration: 0.001ms !important;
+                    transition-duration: 0.001ms !important;
+                }
+                .rv {
+                    opacity: 1;
+                    transform: none;
+                }
+                .tokens li {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <nav class="nav">
+            <div class="wrap nav-in">
+                <a class="nav-mark" href="#top">sadikul<span>.</span>amin</a>
+                <div class="nav-links">
+                    <a href="#research">Research</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#toolkit">Toolkit</a>
+                    <a href="#education">Education</a>
+                    <a href="#achievements">Achievements</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero wrap" id="top">
+            <h1 class="hero-name">Md. Sadikul Amin <em>Sadman</em></h1>
+            <p class="hero-role">
+                Computer Science Graduate | AI/ML Enthusiast | NLP, LLM and CV
+                Researcher
+            </p>
+
+            <p class="tok-label">Input sequence</p>
+            <ul class="tokens" id="tokens">
+                <li>I</li>
+                <li>&nbsp;build</li>
+                <li>&nbsp;sys</li>
+                <li>tems</li>
+                <li>&nbsp;that</li>
+                <li>&nbsp;under</li>
+                <li>stand</li>
+                <li>&nbsp;lang</li>
+                <li>uage</li>
+                <li>.</li>
+            </ul>
+            <p class="tok-meta"><b>10</b> tokens · <b>41</b> characters</p>
+
+            <p class="tok-label">Output</p>
+            <div class="echo">
+                <p>আমি এমন সিস্টেম তৈরি করি যা ভাষা বুঝতে পারে।</p>
+            </div>
+
+            <p class="lead">
+                I build intelligent systems and practical software with a focus
+                on <strong>Natural Language Processing (NLP)</strong>,
+                <strong>Large Language Models (LLMs)</strong>, and
+                <strong>Computer Vision (CV)</strong>.
+            </p>
+
+            <div class="actions">
+                <a class="btn primary" href="mailto:sadikulaminsadman@gmail.com"
+                    >Email me</a
+                >
+                <a
+                    class="btn"
+                    href="https://github.com/SdAm1n"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                >
+                <a
+                    class="btn"
+                    href="https://scholar.google.com/citations?user=SfrBkN4AAAAJ&amp;hl=en"
+                    target="_blank"
+                    rel="noopener"
+                    >Google Scholar</a
+                >
+                <a
+                    class="btn"
+                    href="https://www.linkedin.com/in/sdam1n/"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                >
+                <a class="btn" href="CV.pdf" target="_blank" rel="noopener"
+                    >Download CV</a
+                >
+            </div>
+        </header>
+
+        <section id="research" class="wrap rv">
+            <p class="eyebrow">Research</p>
+            <h2 class="sec-title">Papers and work in the pipeline</h2>
+
+            <article class="pub">
+                <div class="pub-year">2023</div>
+                <div>
+                    <h3 class="pub-title">
+                        Password Shield: Ensuring Utmost Protection for Digital
+                        Credentials
+                    </h3>
+                    <p class="pub-venue">
+                        <em
+                            >26th International Conference on Computer and
+                            Information Technology (ICCIT)</em
+                        >, IEEE · pp. 1–6
+                    </p>
+                    <span class="pill pub-ok">Published</span>
+                </div>
+            </article>
+
+            <article class="pub">
+                <div class="pub-year">2026</div>
+                <div>
+                    <h3 class="pub-title">
+                        Lightweight and Weather-Robust UAV-based Human Detection
+                        in Disaster Scenarios using Homogeneous Cross-Domain
+                        Knowledge Distillation
+                    </h3>
+                    <p class="pub-venue">
+                        Compressing detection models so they stay reliable on
+                        drone hardware in rain, fog, and low light.
+                    </p>
+                    <span class="pill pub-wip"
+                        >Under review · submitted in May 2026</span
+                    >
+                </div>
+            </article>
+
+            <!-- <article class="pub">
+                <div class="pub-year">2026</div>
+                <div>
+                    <h3 class="pub-title">
+                        Uncertainty-Guided Dual-View Learning with Dynamic Cue
+                        Discovery for Hate Speech Detection
+                    </h3>
+                    <p class="pub-venue">
+                        Using model uncertainty to find the cues that actually
+                        separate hateful text from merely offensive text.
+                    </p>
+                    <span class="pill pub-wip">In progress</span>
+                </div>
+            </article> -->
+
+            <article class="pub">
+                <div class="pub-year">Undergrad Thesis</div>
+                <div>
+                    <h3 class="pub-title">
+                        Bangla Regional Dialect Detection and Translation using
+                        LLMs
+                    </h3>
+                    <p class="pub-venue">
+                        Final-year thesis at BUBT. Bangla has dozens of regional
+                        varieties and almost no NLP coverage — this work
+                        identifies the dialect, then translates it into standard
+                        Bangla.
+                    </p>
+                    <span class="pill pub-wip">In progress</span>
+                </div>
+            </article>
+        </section>
+
+        <section id="projects" class="wrap rv">
+            <p class="eyebrow">Projects</p>
+            <h2 class="sec-title">Things I have built</h2>
+
+            <div class="grid">
+                <a
+                    class="card"
+                    href="https://github.com/Dash-Analytic/DashAnalytics"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>Dash Analytics <span class="arw">↗</span></h3>
+                    <p>
+                        A consumer data analytics platform with live dashboards,
+                        predictive models, and customer behaviour breakdowns.
+                    </p>
+                    <div class="stack">
+                        <span>Python</span><span>Django</span
+                        ><span>MongoDB</span><span>scikit-learn</span
+                        ><span>XGBoost</span>
+                    </div>
+                </a>
+
+                <a
+                    class="card"
+                    href="https://github.com/SdAm1n/taskoro"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>Taskoro <span class="arw">↗</span></h3>
+                    <p>
+                        A task manager with reminders, search, and sorting by
+                        date or priority. Sign-in through email, Google,
+                        Facebook, or X.
+                    </p>
+                    <div class="stack">
+                        <span>Flutter</span><span>Dart</span
+                        ><span>Firebase</span><span>Firestore</span>
+                    </div>
+                </a>
+
+                <!-- Credentia: update this href once you know the repo name -->
+                <a
+                    class="card"
+                    href="https://github.com/SdAm1n/Credentia-Winforms"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>Credentia <span class="arw">↗</span></h3>
+                    <p>
+                        A desktop vault that keeps credentials encrypted on the
+                        local machine, behind a deliberately plain interface.
+                    </p>
+                    <div class="stack">
+                        <span>C#</span><span>WinForms</span
+                        ><span>Cryptography</span>
+                    </div>
+                </a>
+
+                <a
+                    class="card"
+                    href="https://github.com/SdAm1n/3d-solar-system"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>3D Solar System <span class="arw">↗</span></h3>
+                    <p>
+                        An orbiting solar system rendered from scratch, written
+                        to learn the graphics pipeline rather than use an
+                        engine.
+                    </p>
+                    <div class="stack"><span>C++</span><span>OpenGL</span></div>
+                </a>
+
+                <a
+                    class="card"
+                    href="https://github.com/SdAm1n/Face-Detector"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>Face Detector <span class="arw">↗</span></h3>
+                    <p>
+                        Real-time face detection on a webcam feed, built
+                        directly against the OpenCV C++ API.
+                    </p>
+                    <div class="stack"><span>C++</span><span>OpenCV</span></div>
+                </a>
+
+                <a
+                    class="card"
+                    href="https://github.com/SdAm1n/Ascii_Art"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <h3>ASCII Art <span class="arw">↗</span></h3>
+                    <p>
+                        Turns images and video into character art by mapping
+                        pixel luminance onto a density ramp.
+                    </p>
+                    <div class="stack"><span>C++</span><span>OpenCV</span></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="toolkit" class="wrap rv">
+            <p class="eyebrow">Toolkit</p>
+            <h2 class="sec-title">What I work with</h2>
+
+            <div class="kit">
+                <div>
+                    <h4>Languages</h4>
+                    <p>Python · C · C++ · Java · C# · Bash</p>
+                </div>
+                <div>
+                    <h4>ML &amp; deep learning</h4>
+                    <p>
+                        PyTorch · TensorFlow · Scikit-Learn · OpenCV · XGBoost
+                    </p>
+                </div>
+                <div>
+                    <h4>LLM Tools</h4>
+                    <p>
+                        Hugging Face Transformers · LangChain · Ollama, Unsloth
+                    </p>
+                </div>
+                <div>
+                    <h4>Data</h4>
+                    <p>NumPy · Pandas · Matplotlib · Seaborn</p>
+                </div>
+                <div>
+                    <h4>Web</h4>
+                    <p>
+                        FastAPI · Django · React · JavaScript · HTML &amp; CSS
+                    </p>
+                </div>
+                <div>
+                    <h4>Databases</h4>
+                    <p>PostgreSQL · MySQL · SQLite · MongoDB</p>
+                </div>
+                <div>
+                    <h4>OS, Tools &amp; Environment</h4>
+                    <p>
+                        Linux (Ubuntu, Fedora, Arch) · Git · Docker · Postman ·
+                        LaTeX
+                    </p>
+                </div>
+                <div>
+                    <h4>IOT &amp; Hardware</h4>
+                    <p>Arduino · ESP · Raspberry Pi</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="wrap rv">
+            <p class="eyebrow">Education</p>
+            <h2 class="sec-title">Where I studied</h2>
+
+            <div class="edu-grid">
+                <div class="edu">
+                    <p class="edu-when">2022 – 2026</p>
+                    <h4>B.Sc. in Computer Science &amp; Engineering (CSE)</h4>
+                    <p>
+                        Bangladesh University of Business &amp; Technology
+                        (BUBT)
+                    </p>
+                    <p>Mirpur 2, Dhaka - 1216</p>
+                    <p class="score">CGPA 3.95 / 4.00</p>
+                </div>
+                <div class="edu">
+                    <p class="edu-when">2017</p>
+                    <h4>Higher Secondary Certificate (HSC)</h4>
+                    <p>Engineering University School &amp; College (EUSC)</p>
+                    <p>BUET Campus, Dhaka - 1000</p>
+                    <p class="score">GPA 5.00 / 5.00</p>
+                </div>
+                <div class="edu">
+                    <p class="edu-when">2015</p>
+                    <h4>Secondary School Certificate (SSC)</h4>
+                    <p>Ahmed Bawany Academy School &amp; College</p>
+                    <p>K.P Ghosh Street, Armanitola, Dhaka - 1100</p>
+                    <p class="score">GPA 5.00 / 5.00</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="wrap rv">
+            <p class="eyebrow">Achievements &amp; Certifications</p>
+            <h2 class="sec-title">What I've accomplished</h2>
+
+            <ul class="wins">
+                <li>
+                    ITEE Fundamental IT Engineer Examination
+                    <span
+                        >— Bangladesh Computer Council &amp; IPA Japan, Oct
+                        2025</span
+                    >
+                </li>
+                <li>
+                    ICPC Dhaka Regional online preliminary, 2021 &amp; 2023
+                    <span>— 6th in the university in 2023</span>
+                </li>
+                <li>
+                    11th place, BUBT Intra University Programming Contest
+                    <span>— 2023</span>
+                </li>
+                <li>
+                    3rd place, Research Poster Presentation
+                    <span>— Brainstorming Week 2024, BUBT</span>
+                </li>
+                <li>Merit-based scholarship <span>— BUBT</span></li>
+                <li>
+                    Python for Everybody &amp; Django for Everybody
+                    <span>— Coursera specializations</span>
+                </li>
+                <li>
+                    Digital Marketing
+                    <span
+                        >— BASIS Institute of Technology &amp; Management,
+                        2020</span
+                    >
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact" class="wrap rv contact">
+            <p class="eyebrow">Contact</p>
+            <p class="contact-line">
+                Working on language, vision, or research?
+                <a href="mailto:sadikulaminsadman@gmail.com">Send me a note.</a>
+            </p>
+            <div class="actions">
+                <a class="btn primary" href="mailto:sadikulaminsadman@gmail.com"
+                    >sadikulaminsadman@gmail.com</a
+                >
+                <a class="btn" href="tel:+8801871213819">+880 1871 213819</a>
+            </div>
+        </section>
+
+        <footer class="wrap">
+            <span>Dhaka, Bangladesh</span>
+            <span class="foot-links">
+                <a
+                    href="https://github.com/SdAm1n"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                >
+                ·
+                <a
+                    href="https://www.linkedin.com/in/sdam1n/"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                >
+                ·
+                <a
+                    href="https://scholar.google.com/citations?user=SfrBkN4AAAAJ&amp;hl=en"
+                    target="_blank"
+                    rel="noopener"
+                    >Google Scholar</a
+                >
+                ·
+                <a href="mailto:sadikulaminsadman@gmail.com">Email</a>
+            </span>
+            <span>© <span id="yr">2026</span> Md. Sadikul Amin Sadman</span>
+        </footer>
+
+        <script>
+            document.getElementById("yr").textContent =
+                new Date().getFullYear();
+
+            // stagger the token reveal
+            document.querySelectorAll("#tokens li").forEach(function (t, i) {
+                t.style.animationDelay = 0.28 + i * 0.055 + "s";
+            });
+
+            // reveal sections as they enter the viewport
+            var io = new IntersectionObserver(
+                function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) {
+                            e.target.classList.add("in");
+                            io.unobserve(e.target);
+                        }
+                    });
+                },
+                { threshold: 0.08, rootMargin: "0px 0px -60px 0px" },
+            );
+
+            document.querySelectorAll(".rv").forEach(function (el) {
+                io.observe(el);
+            });
+        </script>
+    </body>
+</html>
