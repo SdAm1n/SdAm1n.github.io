@@ -6,58 +6,132 @@
         <title>Md. Sadikul Amin Sadman — NLP, LLM &amp; CV Researcher</title>
         <meta
             name="description"
-            content="Md. Sadikul Amin Sadman — Computer Science graduate from Dhaka, Bangladesh. Research in natural language processing, large language models, and computer vision."
+            content="Md. Sadikul Amin Sadman — Computer Science &amp; Engineering graduate from Dhaka, Bangladesh. Research in low-resource and dialectal NLP, multilingual NLP, large language models, and computer vision."
         />
         <meta name="author" content="Md. Sadikul Amin Sadman" />
 
         <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://sdam1n.github.io/" />
         <meta
             property="og:title"
             content="Md. Sadikul Amin Sadman — NLP, LLM &amp; CV Researcher"
         />
         <meta
             property="og:description"
-            content="I build systems that understand language. NLP, LLMs, and CV research from Dhaka, Bangladesh."
+            content="Low-resource and dialectal NLP, LLMs, and computer vision research from Dhaka, Bangladesh."
         />
-        <meta
-            property="og:image"
-            content="https://avatars.githubusercontent.com/u/66502072?v=4"
-        />
+        <meta property="og:image" content="https://sdam1n.github.io/photo.jpg" />
+        <link rel="canonical" href="https://sdam1n.github.io/" />
+
+        <!-- Search-engine info (schema.org): not shown on the page. -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Md. Sadikul Amin Sadman",
+                "url": "https://sdam1n.github.io/",
+                "image": "https://sdam1n.github.io/photo.jpg",
+                "email": "mailto:sadikulaminsadman@gmail.com",
+                "identifier": "https://orcid.org/0009-0000-6063-9023",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Dhaka",
+                    "addressCountry": "BD"
+                },
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Bangladesh University of Business & Technology"
+                },
+                "knowsAbout": [
+                    "Natural Language Processing",
+                    "Low-Resource and Dialectal NLP",
+                    "Multilingual and Cross-Lingual NLP",
+                    "Large Language Models",
+                    "LLM Reasoning",
+                    "Multimodal NLP",
+                    "Computer Vision"
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0000-6063-9023",
+                    "https://scholar.google.com/citations?user=SfrBkN4AAAAJ",
+                    "https://github.com/SdAm1n",
+                    "https://www.linkedin.com/in/sdam1n/"
+                ]
+            }
+        </script>
+
+        <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+        <meta name="color-scheme" content="light dark" />
 
         <link
             rel="icon"
-            href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20rx='15'%20fill='%2314142b'/><text%20x='32'%20y='42'%20text-anchor='middle'%20font-family='Georgia%2CTimes%20New%20Roman%2Cserif'%20font-size='40'%20fill='%235ee0b4'>S</text><rect%20x='17'%20y='48'%20width='30'%20height='3.5'%20rx='1.75'%20fill='%235ee0b4'%20opacity='0.5'/></svg>"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Etext%7Bfill:%238b1e3f%7D@media (prefers-color-scheme:dark)%7Btext%7Bfill:%23f29bb3%7D%7D%3C/style%3E%3Ctext x='32' y='52' text-anchor='middle' font-family='Georgia,Times New Roman,serif' font-style='italic' font-weight='600' font-size='62'%3ES%3C/text%3E%3C/svg%3E"
         />
-        <meta name="theme-color" content="#14142b" />
+
+        <!-- Apply the saved or system theme before first paint, so the page never flashes the wrong colours. -->
+        <script>
+            (function () {
+                var t = null;
+                try {
+                    t = localStorage.getItem("theme");
+                } catch (e) {}
+                if (t !== "light" && t !== "dark") {
+                    t =
+                        window.matchMedia &&
+                        window.matchMedia("(prefers-color-scheme: dark)").matches
+                            ? "dark"
+                            : "light";
+                }
+                document.documentElement.setAttribute("data-theme", t);
+            })();
+        </script>
+
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+Bengali:wght@400;500&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap"
             rel="stylesheet"
         />
 
         <style>
             :root {
-                --ink: #14142b;
-                --ink-2: #1c1c3d;
-                --ink-3: #262650;
-                --paper: #ece9f4;
-                --muted: #9a97b8;
-                --jade: #5ee0b4;
-                --amber: #f5a65b;
-                --line: rgba(154, 151, 184, 0.18);
+                --bg: #ffffff;
+                --ink: #1a1a1a;
+                --ink-2: #3d3d3d;
+                --muted: #5c5c5c;
+                --line: #e6e3e3;
+                --accent: #8b1e3f;
 
-                --display: "Fraunces", Georgia, serif;
-                --body:
-                    "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif;
-                --mono: "JetBrains Mono", ui-monospace, monospace;
-                --bangla: "Noto Serif Bengali", serif;
-
-                --wrap: 1080px;
-                --gap: clamp(4.5rem, 11vw, 8.5rem);
+                --serif: "Newsreader", Georgia, "Times New Roman", serif;
+                --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo,
+                    monospace;
+                --col: 720px;
             }
 
-            * {
+            /* No-JS fallback: follow the system setting. */
+            @media (prefers-color-scheme: dark) {
+                :root:not([data-theme="light"]) {
+                    --bg: #141414;
+                    --ink: #ebe7e3;
+                    --ink-2: #cfcac5;
+                    --muted: #a39e99;
+                    --line: #2c2a2a;
+                    --accent: #f29bb3;
+                }
+            }
+            :root[data-theme="dark"] {
+                --bg: #141414;
+                --ink: #ebe7e3;
+                --ink-2: #cfcac5;
+                --muted: #a39e99;
+                --line: #2c2a2a;
+                --accent: #f29bb3;
+            }
+
+            *,
+            *::before,
+            *::after {
                 box-sizing: border-box;
             }
 
@@ -67,1031 +141,852 @@
 
             body {
                 margin: 0;
-                background: var(--ink);
-                color: var(--paper);
-                font-family: var(--body);
-                font-size: 17px;
-                line-height: 1.65;
+                background: var(--bg);
+                color: var(--ink);
+                font-family: var(--serif);
+                font-size: 18px;
+                line-height: 1.6;
                 -webkit-font-smoothing: antialiased;
-            }
-
-            /* very quiet ambient wash, no pattern */
-            body::before {
-                content: "";
-                position: fixed;
-                inset: 0;
-                background:
-                    radial-gradient(
-                        60rem 40rem at 78% -10%,
-                        rgba(94, 224, 180, 0.09),
-                        transparent 60%
-                    ),
-                    radial-gradient(
-                        50rem 40rem at 5% 8%,
-                        rgba(245, 166, 91, 0.06),
-                        transparent 60%
-                    );
-                pointer-events: none;
-                z-index: 0;
-            }
-
-            .wrap {
-                width: min(100% - 2.5rem, var(--wrap));
-                margin-inline: auto;
-                position: relative;
-                z-index: 1;
+                text-rendering: optimizeLegibility;
             }
 
             a {
-                color: inherit;
+                color: var(--accent);
+                text-underline-offset: 3px;
             }
 
             :focus-visible {
-                outline: 2px solid var(--jade);
+                outline: 2px solid var(--accent);
                 outline-offset: 3px;
                 border-radius: 2px;
             }
 
-            .eyebrow {
+            .wrap {
+                width: 100%;
+                max-width: var(--col);
+                margin: 0 auto;
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+
+            .mono {
                 font-family: var(--mono);
-                font-size: 0.7rem;
-                letter-spacing: 0.16em;
-                text-transform: uppercase;
-                color: var(--muted);
-                margin: 0 0 1.5rem;
-                display: flex;
-                align-items: center;
-                gap: 0.85rem;
-            }
-            .eyebrow::after {
-                content: "";
-                flex: 1;
-                height: 1px;
-                background: var(--line);
             }
 
-            h2.sec-title {
-                font-family: var(--display);
-                font-weight: 400;
-                font-size: clamp(1.9rem, 4vw, 2.6rem);
-                line-height: 1.15;
-                letter-spacing: -0.015em;
-                margin: 0 0 2.75rem;
+            .skip {
+                position: absolute;
+                left: -9999px;
+                top: 8px;
+                padding: 8px 12px;
+                background: var(--bg);
+                color: var(--ink);
+                font-family: var(--mono);
+                font-size: 13px;
+                z-index: 10;
+            }
+            .skip:focus {
+                left: 8px;
             }
 
-            /* ---------- nav ---------- */
-            .nav {
-                position: sticky;
-                top: 0;
-                z-index: 20;
-                backdrop-filter: blur(14px);
-                background: rgba(20, 20, 43, 0.72);
-                border-bottom: 1px solid var(--line);
-            }
-            .nav-in {
+            /* ---------- top bar ---------- */
+            .top {
                 display: flex;
+                flex-wrap: wrap;
                 align-items: center;
                 justify-content: space-between;
-                height: 60px;
+                gap: 8px 24px;
+                padding-top: 16px;
+                padding-bottom: 16px;
             }
-            .nav-mark {
-                font-family: var(--mono);
-                font-size: 0.78rem;
-                letter-spacing: 0.1em;
-                color: var(--paper);
-                text-decoration: none;
-            }
-            .nav-mark span {
-                color: var(--jade);
-            }
-            .nav-links {
+            .logo {
                 display: flex;
-                gap: 1.25rem;
-            }
-            .nav-links a {
-                font-family: var(--mono);
-                font-size: 0.72rem;
-                letter-spacing: 0.09em;
-                text-transform: uppercase;
-                color: var(--muted);
+                align-items: center;
+                min-height: 44px;
                 text-decoration: none;
-                transition: color 0.18s ease;
-            }
-            .nav-links a:hover {
-                color: var(--jade);
-            }
-            @media (max-width: 860px) {
-                .nav-links {
-                    display: none;
-                }
-            }
-
-            /* ---------- hero: the tokenizer ---------- */
-            .hero {
-                padding: clamp(4rem, 10vw, 7.5rem) 0 var(--gap);
-            }
-
-            .hero-name {
-                font-family: var(--display);
-                font-weight: 300;
-                font-size: clamp(2.1rem, 6.2vw, 4.1rem);
-                line-height: 1.04;
-                letter-spacing: -0.03em;
-                margin: 0 0 0.35rem;
-            }
-            .hero-name em {
+                font-family: var(--serif);
                 font-style: italic;
-                font-weight: 400;
+                font-weight: 500;
+                font-size: 32px;
+                line-height: 1;
+                color: var(--accent);
             }
-
-            .hero-role {
-                font-family: var(--mono);
-                font-size: 0.76rem;
-                letter-spacing: 0.13em;
-                text-transform: uppercase;
-                color: var(--muted);
-                margin: 0 0 3.25rem;
-            }
-
-            .tok-label {
-                font-family: var(--mono);
-                font-size: 0.68rem;
-                letter-spacing: 0.14em;
-                text-transform: uppercase;
-                color: var(--muted);
-                margin: 0 0 1rem;
-            }
-
-            .tokens {
+            .menu {
+                margin-left: auto;
                 display: flex;
                 flex-wrap: wrap;
-                gap: 0.3rem 0.28rem;
-                font-family: var(--display);
-                font-size: clamp(1.5rem, 4.4vw, 2.9rem);
-                font-weight: 400;
-                line-height: 1.35;
-                letter-spacing: -0.015em;
-                margin: 0 0 1.1rem;
-                padding: 0;
-                list-style: none;
-            }
-            .tokens li {
-                padding: 0.06em 0.3em;
-                border-radius: 5px;
-                background: rgba(94, 224, 180, 0.1);
-                box-shadow: inset 0 -1px 0 rgba(94, 224, 180, 0.28);
-                opacity: 0;
-                transform: translateY(0.35em);
-                animation: tokIn 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
-                transition:
-                    background 0.2s ease,
-                    box-shadow 0.2s ease;
-            }
-            .tokens li:nth-child(even) {
-                background: rgba(94, 224, 180, 0.055);
-            }
-            .tokens:hover li {
-                background: rgba(94, 224, 180, 0.05);
-                box-shadow: inset 0 -1px 0 rgba(94, 224, 180, 0.14);
-            }
-            .tokens li:hover {
-                background: rgba(94, 224, 180, 0.22);
-                box-shadow: inset 0 -1px 0 var(--jade);
-            }
-            @keyframes tokIn {
-                to {
-                    opacity: 1;
-                    transform: none;
-                }
-            }
-
-            .tok-meta {
-                font-family: var(--mono);
-                font-size: 0.7rem;
-                color: var(--muted);
-                margin: 0 0 2rem;
-                letter-spacing: 0.05em;
-            }
-            .tok-meta b {
-                color: var(--jade);
-                font-weight: 500;
-            }
-
-            .echo {
-                border-left: 2px solid rgba(245, 166, 91, 0.5);
-                padding: 0.15rem 0 0.15rem 1.1rem;
-                margin: 0 0 2.5rem;
-                max-width: 44ch;
-            }
-            .echo p {
-                font-family: var(--bangla);
-                font-size: 1.12rem;
-                line-height: 1.8;
-                margin: 0;
-                color: var(--paper);
-            }
-
-            .lead {
-                max-width: 62ch;
-                color: var(--muted);
-                font-size: 1.02rem;
-                line-height: 1.75;
-                margin: 0 0 2.5rem;
-            }
-            .lead strong {
-                color: var(--paper);
-                font-weight: 500;
-            }
-
-            .actions {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 0.6rem;
-            }
-            .btn {
-                display: inline-flex;
                 align-items: center;
-                gap: 0.5rem;
+                gap: 4px 18px;
                 font-family: var(--mono);
-                font-size: 0.75rem;
-                letter-spacing: 0.06em;
-                text-decoration: none;
-                padding: 0.72rem 1.15rem;
-                border-radius: 7px;
-                border: 1px solid var(--line);
-                color: var(--paper);
-                transition:
-                    border-color 0.18s ease,
-                    color 0.18s ease,
-                    background 0.18s ease,
-                    transform 0.18s ease;
+                font-size: 13px;
             }
-            .btn:hover {
-                border-color: var(--jade);
-                color: var(--jade);
-                transform: translateY(-1px);
-            }
-            .btn.primary {
-                background: var(--jade);
-                border-color: var(--jade);
-                color: #0d2a22;
-                font-weight: 500;
-            }
-            .btn.primary:hover {
-                background: #7ceac5;
-                border-color: #7ceac5;
-                color: #0d2a22;
-            }
-
-            /* ---------- reveal on scroll ---------- */
-            .rv {
-                opacity: 0;
-                transform: translateY(18px);
-                transition:
-                    opacity 0.6s ease,
-                    transform 0.6s ease;
-            }
-            .rv.in {
-                opacity: 1;
-                transform: none;
-            }
-
-            section {
-                padding-bottom: var(--gap);
-            }
-
-            /* ---------- publications ---------- */
-            .pub {
-                display: grid;
-                grid-template-columns: 5.5rem 1fr;
-                gap: 1.5rem;
-                padding: 1.85rem 0;
-                border-top: 1px solid var(--line);
-            }
-            .pub:last-of-type {
-                border-bottom: 1px solid var(--line);
-            }
-            .pub-year {
-                font-family: var(--mono);
-                font-size: 0.75rem;
+            .menu a {
                 color: var(--muted);
-                padding-top: 0.35rem;
-            }
-            .pub-title {
-                font-family: var(--display);
-                font-weight: 400;
-                font-size: clamp(1.1rem, 2.1vw, 1.4rem);
-                line-height: 1.35;
-                margin: 0 0 0.5rem;
-                letter-spacing: -0.01em;
-            }
-            .pub-venue {
-                margin: 0 0 0.85rem;
-                color: var(--muted);
-                font-size: 0.94rem;
-            }
-            .pub-venue em {
-                color: var(--paper);
-                font-style: normal;
-            }
-            .pill {
-                display: inline-block;
-                font-family: var(--mono);
-                font-size: 0.63rem;
-                letter-spacing: 0.13em;
-                text-transform: uppercase;
-                padding: 0.3rem 0.6rem;
-                border-radius: 100px;
-                border: 1px solid;
-            }
-            .pill.pub-ok {
-                color: var(--jade);
-                border-color: rgba(94, 224, 180, 0.4);
-                background: rgba(94, 224, 180, 0.07);
-            }
-            .pill.pub-wip {
-                color: var(--amber);
-                border-color: rgba(245, 166, 91, 0.4);
-                background: rgba(245, 166, 91, 0.07);
-            }
-            @media (max-width: 640px) {
-                .pub {
-                    grid-template-columns: 1fr;
-                    gap: 0.6rem;
-                }
-                .pub-year {
-                    padding-top: 0;
-                }
-            }
-
-            /* ---------- projects ---------- */
-            .grid {
-                display: grid;
-                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-                gap: 1rem;
-            }
-            .card {
-                display: block;
                 text-decoration: none;
-                background: var(--ink-2);
-                border: 1px solid var(--line);
-                border-radius: 12px;
-                padding: 1.6rem 1.5rem 1.4rem;
-                transition:
-                    border-color 0.2s ease,
-                    transform 0.2s ease,
-                    background 0.2s ease;
             }
-            .card:hover {
-                border-color: rgba(94, 224, 180, 0.45);
-                background: var(--ink-3);
-                transform: translateY(-3px);
+            .menu a:hover {
+                color: var(--ink);
             }
-            .card h3 {
-                font-family: var(--display);
-                font-weight: 400;
-                font-size: 1.22rem;
-                margin: 0 0 0.55rem;
-                letter-spacing: -0.01em;
+            .theme-toggle {
+                width: 44px;
+                height: 44px;
                 display: flex;
-                align-items: baseline;
-                justify-content: space-between;
-                gap: 1rem;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                background: transparent;
+                border: 0;
+                border-radius: 8px;
+                color: var(--ink);
+                cursor: pointer;
             }
-            .card h3 .arw {
-                font-family: var(--mono);
-                font-size: 0.85rem;
+            .theme-toggle:hover {
+                color: var(--accent);
+            }
+            .theme-toggle .sun {
+                display: none;
+            }
+            :root[data-theme="dark"] .theme-toggle .sun {
+                display: block;
+            }
+            :root[data-theme="dark"] .theme-toggle .moon {
+                display: none;
+            }
+
+            /* ---------- about ---------- */
+            main {
+                padding-top: 48px;
+                padding-bottom: 24px;
+            }
+            .about {
+                margin-bottom: 64px;
+            }
+            .who {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 20px 28px;
+                margin-bottom: 28px;
+            }
+            .portrait {
+                flex: 0 0 120px;
+                width: 120px;
+                height: 120px;
+                border-radius: 50%;
+                object-fit: cover;
+                object-position: 50% 22%;
+                border: 1px solid var(--line);
+                background: #ffffff;
+            }
+            .who-text {
+                flex: 1 1 320px;
+                min-width: 0;
+            }
+            h1 {
+                margin: 0 0 6px;
+                font-size: 40px;
+                line-height: 1.1;
+                font-weight: 500;
+                letter-spacing: -0.015em;
+            }
+            .role {
+                margin: 0;
+                font-size: 16px;
+                font-variant: small-caps;
+                letter-spacing: 0.03em;
                 color: var(--muted);
-                transition:
-                    color 0.2s ease,
-                    transform 0.2s ease;
             }
-            .card:hover h3 .arw {
-                color: var(--jade);
-                transform: translateX(3px);
-            }
-            .card p {
-                margin: 0 0 1.1rem;
-                color: var(--muted);
-                font-size: 0.93rem;
+            .bio {
+                margin: 0 0 32px;
+                font-size: 20px;
                 line-height: 1.6;
             }
-            .stack {
+            .links {
                 display: flex;
                 flex-wrap: wrap;
-                gap: 0.35rem;
-            }
-            .stack span {
+                gap: 6px 20px;
                 font-family: var(--mono);
-                font-size: 0.66rem;
-                letter-spacing: 0.05em;
-                color: var(--muted);
-                border: 1px solid var(--line);
-                padding: 0.22rem 0.5rem;
-                border-radius: 5px;
+                font-size: 14px;
             }
 
-            /* ---------- toolkit ---------- */
-            .kit {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-                gap: 2.25rem 2.5rem;
+            /* ---------- sections ---------- */
+            section {
+                margin-bottom: 56px;
             }
-            .kit h4 {
-                font-family: var(--mono);
-                font-size: 0.68rem;
-                letter-spacing: 0.14em;
-                text-transform: uppercase;
-                color: var(--jade);
+            h2 {
+                margin: 0 0 8px;
+                padding-bottom: 8px;
+                border-bottom: 1px solid var(--line);
+                font-size: 22px;
                 font-weight: 500;
-                margin: 0 0 0.85rem;
-                padding-bottom: 0.7rem;
+                font-variant: small-caps;
+                letter-spacing: 0.04em;
+            }
+            .interests {
+                margin: 16px 0 0;
+            }
+
+            /* a row with a narrow label column on the left */
+            .row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 4px 24px;
+            }
+            .row-label {
+                flex: 0 0 88px;
+                margin: 0;
+                padding-top: 3px;
+                font-family: var(--mono);
+                font-size: 13px;
+                color: var(--muted);
+            }
+            .row-body {
+                flex: 1 1 480px;
+                min-width: 0;
+                margin: 0;
+            }
+            .row-body p {
+                margin: 0;
+            }
+
+            /* publications */
+            .pub {
+                padding: 20px 0;
                 border-bottom: 1px solid var(--line);
             }
-            .kit p {
-                margin: 0;
-                color: var(--paper);
-                font-size: 0.95rem;
-                line-height: 1.9;
+            .pub-title {
+                margin: 0 0 4px;
+                font-size: 19px;
+                font-weight: 600;
+                line-height: 1.35;
+            }
+            .pub-authors {
+                font-size: 16px;
+                color: var(--muted);
+            }
+            .pub-authors strong {
+                font-weight: 600;
+                color: var(--ink);
+            }
+            .pub-venue {
+                margin-top: 4px !important;
+                font-size: 16px;
+                font-style: italic;
+                color: var(--ink-2);
+            }
+            .pub-doi {
+                margin-top: 6px !important;
+                font-family: var(--mono);
+                font-size: 13px;
+                overflow-wrap: anywhere;
             }
 
-            /* ---------- education ---------- */
-            .edu-grid {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-                gap: 0 2.5rem;
-            }
+            /* education */
             .edu {
-                padding: 1.35rem 0 0;
-                border-top: 1px solid var(--line);
+                padding: 14px 0;
             }
-            .edu-when {
-                font-family: var(--mono);
-                font-size: 0.72rem;
-                letter-spacing: 0.1em;
-                color: var(--jade);
-                margin: 0 0 0.6rem;
+            .edu-degree {
+                font-weight: 600;
             }
-            .edu h4 {
-                font-family: var(--display);
-                font-weight: 400;
-                font-size: 1.12rem;
-                line-height: 1.3;
-                margin: 0 0 0.35rem;
+            .edu-school {
+                font-size: 16px;
+                color: var(--ink-2);
             }
-            .edu p {
-                margin: 0;
-                color: var(--muted);
-                font-size: 0.9rem;
-            }
-            .edu .score {
-                font-family: var(--mono);
-                color: var(--paper);
-                font-size: 0.82rem;
-                margin-top: 0.5rem;
-            }
-
-            ul.wins {
-                list-style: none;
-                margin: 0;
-                padding: 0;
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-                gap: 0 3rem;
-            }
-            ul.wins li {
-                padding: 0.8rem 0 0.8rem 1.4rem;
-                position: relative;
-                font-size: 0.94rem;
-                line-height: 1.55;
-                color: var(--paper);
-                border-top: 1px solid var(--line);
-            }
-            ul.wins li::before {
-                content: "—";
-                position: absolute;
-                left: 0;
-                top: 0.8rem;
-                color: var(--jade);
-                font-family: var(--mono);
-                font-size: 0.8rem;
-            }
-            ul.wins li span {
+            .edu-score {
+                margin-top: 2px !important;
+                font-size: 16px;
+                font-style: italic;
                 color: var(--muted);
             }
 
-            /* ---------- contact ---------- */
-            .contact {
-                text-align: left;
+            /* honors */
+            .honor {
+                padding: 10px 0;
             }
-            .contact-line {
-                font-family: var(--display);
-                font-weight: 300;
-                font-size: clamp(1.7rem, 4.6vw, 3rem);
-                line-height: 1.2;
-                letter-spacing: -0.025em;
-                margin: 0 0 2rem;
-                max-width: 20ch;
-            }
-            .contact-line a {
-                color: var(--jade);
-                text-decoration: none;
-                border-bottom: 1px solid rgba(94, 224, 180, 0.35);
-            }
-            .contact-line a:hover {
-                border-bottom-color: var(--jade);
+            .honor-detail {
+                color: var(--muted);
             }
 
-            footer {
-                border-top: 1px solid var(--line);
-                padding: 2rem 0 3rem;
+            /* projects */
+            .project {
+                padding: 14px 0;
+            }
+            .project p {
+                margin: 0;
+            }
+            .project-name {
+                margin-bottom: 2px !important;
+                font-weight: 600;
+            }
+            .project-name a {
+                color: var(--ink);
+                text-decoration-color: var(--accent);
+                text-underline-offset: 4px;
+            }
+            .project-name a:hover {
+                color: var(--accent);
+            }
+            .project-desc {
+                margin-bottom: 4px !important;
+                font-size: 17px;
+                color: var(--ink-2);
+            }
+            .project-stack {
+                font-family: var(--mono);
+                font-size: 12px;
+                color: var(--muted);
+            }
+
+            /* skills */
+            .skill {
                 display: flex;
                 flex-wrap: wrap;
-                gap: 1rem;
+                gap: 0 24px;
+                padding: 8px 0;
+                font-size: 17px;
+            }
+            .skill dt {
+                flex: 0 0 150px;
+                margin: 0;
+                font-weight: 600;
+            }
+            .skill dd {
+                flex: 1 1 400px;
+                min-width: 0;
+                margin: 0;
+                color: var(--ink-2);
+            }
+            dl {
+                margin: 0;
+            }
+
+            /* footer */
+            footer {
+                display: flex;
+                flex-wrap: wrap;
                 justify-content: space-between;
+                gap: 8px 24px;
+                padding-top: 20px;
+                padding-bottom: 40px;
+                border-top: 1px solid var(--line);
                 font-family: var(--mono);
-                font-size: 0.7rem;
+                font-size: 12px;
                 color: var(--muted);
-                letter-spacing: 0.05em;
             }
             footer a {
                 color: var(--muted);
                 text-decoration: none;
             }
             footer a:hover {
-                color: var(--jade);
+                color: var(--ink);
             }
-            .foot-links {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 0.4rem;
+
+            @media (max-width: 560px) {
+                .theme-toggle {
+                    order: 2;
+                    margin-left: auto;
+                }
+                .menu {
+                    order: 3;
+                    flex-basis: 100%;
+                    margin-left: 0;
+                }
+                body {
+                    font-size: 17px;
+                }
+                h1 {
+                    font-size: 32px;
+                }
+                .bio {
+                    font-size: 18px;
+                }
+                .row-label {
+                    padding-top: 0;
+                }
             }
 
             @media (prefers-reduced-motion: reduce) {
                 html {
                     scroll-behavior: auto;
                 }
-                *,
-                *::before,
-                *::after {
-                    animation-duration: 0.001ms !important;
-                    transition-duration: 0.001ms !important;
-                }
-                .rv {
-                    opacity: 1;
-                    transform: none;
-                }
-                .tokens li {
-                    opacity: 1;
-                    transform: none;
-                }
             }
         </style>
     </head>
     <body>
-        <nav class="nav">
-            <div class="wrap nav-in">
-                <a class="nav-mark" href="#top">sadikul<span>.</span>amin</a>
-                <div class="nav-links">
-                    <a href="#research">Research</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#toolkit">Toolkit</a>
-                    <a href="#education">Education</a>
-                    <a href="#achievements">Achievements</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </div>
-        </nav>
+        <a class="skip" href="#main">Skip to content</a>
 
-        <header class="hero wrap" id="top">
-            <h1 class="hero-name">Md. Sadikul Amin <em>Sadman</em></h1>
-            <p class="hero-role">
-                Computer Science Graduate | AI/ML Enthusiast | NLP, LLM and CV
-                Researcher
-            </p>
+        <header id="top" class="wrap top">
+            <a class="logo" href="#top" aria-label="Md. Sadikul Amin Sadman — home"
+                ><span aria-hidden="true">S</span></a
+            >
+            <nav class="menu" aria-label="Main">
+                <a href="#publications">publications</a>
+                <a href="#education">education</a>
+                <a href="#projects">projects</a>
+                <a href="CV.pdf" target="_blank" rel="noopener">cv</a>
 
-            <p class="tok-label">Input sequence</p>
-            <ul class="tokens" id="tokens">
-                <li>I</li>
-                <li>&nbsp;build</li>
-                <li>&nbsp;sys</li>
-                <li>tems</li>
-                <li>&nbsp;that</li>
-                <li>&nbsp;under</li>
-                <li>stand</li>
-                <li>&nbsp;lang</li>
-                <li>uage</li>
-                <li>.</li>
-            </ul>
-            <p class="tok-meta"><b>10</b> tokens · <b>41</b> characters</p>
-
-            <p class="tok-label">Output</p>
-            <div class="echo">
-                <p>আমি এমন সিস্টেম তৈরি করি যা ভাষা বুঝতে পারে।</p>
-            </div>
-
-            <p class="lead">
-                I build intelligent systems and practical software with a focus
-                on <strong>Natural Language Processing (NLP)</strong>,
-                <strong>Large Language Models (LLMs)</strong>, and
-                <strong>Computer Vision (CV)</strong>.
-            </p>
-
-            <div class="actions">
-                <a class="btn primary" href="mailto:sadikulaminsadman@gmail.com"
-                    >Email me</a
+            </nav>
+            <button
+                type="button"
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="Switch to dark mode"
+            >
+                <svg
+                    class="moon"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
                 >
-                <a
-                    class="btn"
-                    href="https://github.com/SdAm1n"
-                    target="_blank"
-                    rel="noopener"
-                    >GitHub</a
+                    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+                </svg>
+                <svg
+                    class="sun"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
                 >
-                <a
-                    class="btn"
-                    href="https://scholar.google.com/citations?user=SfrBkN4AAAAJ&amp;hl=en"
-                    target="_blank"
-                    rel="noopener"
-                    >Google Scholar</a
-                >
-                <a
-                    class="btn"
-                    href="https://www.linkedin.com/in/sdam1n/"
-                    target="_blank"
-                    rel="noopener"
-                    >LinkedIn</a
-                >
-                <a class="btn" href="CV.pdf" target="_blank" rel="noopener"
-                    >Download CV</a
-                >
-            </div>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path
+                        d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+                    ></path>
+                </svg>
+            </button>
         </header>
 
-        <section id="research" class="wrap rv">
-            <p class="eyebrow">Research</p>
-            <h2 class="sec-title">Papers and work in the pipeline</h2>
-
-            <article class="pub">
-                <div class="pub-year">2023</div>
-                <div>
-                    <h3 class="pub-title">
-                        Password Shield: Ensuring Utmost Protection for Digital
-                        Credentials
-                    </h3>
-                    <p class="pub-venue">
-                        <em
-                            >26th International Conference on Computer and
-                            Information Technology (ICCIT)</em
-                        >, IEEE · pp. 1–6
-                    </p>
-                    <span class="pill pub-ok">Published</span>
+        <main id="main" class="wrap">
+            <div class="about">
+                <div class="who">
+                    <img
+                        class="portrait"
+                        src="data:image/jpeg;base64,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"
+                        width="120"
+                        height="120"
+                        alt="Portrait of Md. Sadikul Amin Sadman"
+                    />
+                    <div class="who-text">
+                        <h1>Md. Sadikul Amin Sadman</h1>
+                        <p class="role">
+                            Computer Science &amp; Engineering Graduate | NLP,
+                            LLM and CV Researcher
+                        </p>
+                    </div>
                 </div>
-            </article>
 
-            <article class="pub">
-                <div class="pub-year">2026</div>
-                <div>
-                    <h3 class="pub-title">
-                        Lightweight and Weather-Robust UAV-based Human Detection
-                        in Disaster Scenarios using Homogeneous Cross-Domain
-                        Knowledge Distillation
-                    </h3>
-                    <p class="pub-venue">
-                        Compressing detection models so they stay reliable on
-                        drone hardware in rain, fog, and low light.
-                    </p>
-                    <span class="pill pub-wip"
-                        >Under review · submitted in May 2026</span
+                <p class="bio">
+                    My research is in natural language processing. I focus on
+                    low-resource and dialectal languages, where little data is
+                    available; on how large language models reason; and on
+                    real-world applications of NLP, including computer vision
+                    problems that involve language.
+                </p>
+
+                <div class="links">
+                    <a href="mailto:sadikulaminsadman@gmail.com">Email</a>
+                    <a href="https://github.com/SdAm1n" target="_blank" rel="noopener"
+                        >GitHub</a
                     >
+                    <a
+                        href="https://scholar.google.com/citations?user=SfrBkN4AAAAJ&amp;hl=en"
+                        target="_blank"
+                        rel="noopener"
+                        >Google Scholar</a
+                    >
+                    <a
+                        href="https://orcid.org/0009-0000-6063-9023"
+                        target="_blank"
+                        rel="noopener"
+                        >ORCID</a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/sdam1n/"
+                        target="_blank"
+                        rel="noopener"
+                        >LinkedIn</a
+                    >
+                    <a href="CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
                 </div>
-            </article>
+            </div>
 
-            <!-- <article class="pub">
-                <div class="pub-year">2026</div>
-                <div>
-                    <h3 class="pub-title">
-                        Uncertainty-Guided Dual-View Learning with Dynamic Cue
-                        Discovery for Hate Speech Detection
-                    </h3>
-                    <p class="pub-venue">
-                        Using model uncertainty to find the cues that actually
-                        separate hateful text from merely offensive text.
+            <section aria-labelledby="h-interests">
+                <h2 id="h-interests">Research interests</h2>
+                <p class="interests">
+                    Low-Resource &amp; Dialectal NLP · Multilingual &amp;
+                    Cross-Lingual NLP · Large Language Models · LLM Reasoning ·
+                    Multimodal NLP · Computer Vision
+                </p>
+            </section>
+
+            <section id="publications" aria-labelledby="h-publications">
+                <h2 id="h-publications">Publications</h2>
+
+                <article class="pub row">
+                    <p class="row-label">2023</p>
+                    <div class="row-body">
+                        <h3 class="pub-title">
+                            Password Shield: Ensuring Utmost Protection for
+                            Digital Credentials
+                        </h3>
+                        <p class="pub-authors">
+                            <strong>Md. Sadikul Amin Sadman</strong>, Nusrat
+                            Jahan Sumaiya, Md. Mamun Hossain, Md. Anwar Hussen
+                            Wadud, Md. Ashiqur Rahman
+                        </p>
+                        <p class="pub-venue">
+                            26th International Conference on Computer and
+                            Information Technology (ICCIT), IEEE · pp. 1–6
+                        </p>
+                        <p class="pub-doi">
+                            <a
+                                href="https://doi.org/10.1109/ICCIT60459.2023.10441512"
+                                target="_blank"
+                                rel="noopener"
+                                >doi:10.1109/ICCIT60459.2023.10441512</a
+                            >
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pub row">
+                    <p class="row-label">2026</p>
+                    <div class="row-body">
+                        <h3 class="pub-title">
+                            The Bangla Upovasha Corpus: A Multi-Parallel Corpus
+                            of Nine Bangla Regional Dialects for Dialect
+                            Identification and Translation
+                        </h3>
+                        <p class="pub-authors">
+                            <strong>Md. Sadikul Amin Sadman</strong>, Md. Mithun
+                            Hossain, Nusrat Jahan Sumaiya, Md. Khairul Basher
+                            Hasib, Md. Rakibul Hasan, Md. Mamun Hossain,
+                            Muhammad Aminur Rahaman, A. B. M. Shawkat Ali
+                        </p>
+                        <p class="pub-venue">
+                            Under review · ACL Rolling Review, Oct 2026 cycle
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pub row">
+                    <p class="row-label">2026</p>
+                    <div class="row-body">
+                        <h3 class="pub-title">
+                            Lightweight and Weather-Robust UAV-Based Human
+                            Detection in Disaster Scenarios using Homogeneous
+                            Cross-Domain Knowledge Distillation
+                        </h3>
+                        <p class="pub-authors">
+                            Nusrat Jahan Sumaiya,
+                            <strong>Md. Sadikul Amin Sadman</strong>, Ahmed
+                            Shafkat, Md. Mamun Hossain, Maruf Billah
+                        </p>
+                        <p class="pub-venue">Under review · Array (Elsevier)</p>
+                    </div>
+                </article>
+
+                <article class="pub row">
+                    <p class="row-label">In prep.</p>
+                    <div class="row-body">
+                        <h3 class="pub-title">
+                            Uncertainty-Guided Dual-View Learning with Dynamic
+                            Cue Discovery for Hate Speech Detection
+                        </h3>
+                        <p class="pub-authors">
+                            Md. Mithun Hossain,
+                            <strong>Md. Sadikul Amin Sadman</strong>, Sudipto
+                            Chaki, M. F. Mridha
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <section id="education" aria-labelledby="h-education">
+                <h2 id="h-education">Education</h2>
+
+                <div class="edu row">
+                    <p class="row-label">2022 – 2026</p>
+                    <div class="row-body">
+                        <p class="edu-degree">
+                            B.Sc. in Computer Science &amp; Engineering (CSE)
+                        </p>
+                        <p class="edu-school">
+                            Bangladesh University of Business &amp; Technology
+                            (BUBT), Mirpur 2, Dhaka - 1216
+                        </p>
+                        <p class="edu-score">CGPA 3.95 / 4.00</p>
+                    </div>
+                </div>
+
+                <div class="edu row">
+                    <p class="row-label">2017</p>
+                    <div class="row-body">
+                        <p class="edu-degree">Higher Secondary Certificate (HSC)</p>
+                        <p class="edu-school">
+                            Engineering University School &amp; College (EUSC),
+                            BUET Campus, Dhaka - 1000
+                        </p>
+                        <p class="edu-score">GPA 5.00 / 5.00</p>
+                    </div>
+                </div>
+
+                <div class="edu row">
+                    <p class="row-label">2015</p>
+                    <div class="row-body">
+                        <p class="edu-degree">Secondary School Certificate (SSC)</p>
+                        <p class="edu-school">
+                            Ahmed Bawany Academy School &amp; College, K.P Ghosh
+                            Street, Armanitola, Dhaka - 1100
+                        </p>
+                        <p class="edu-score">GPA 5.00 / 5.00</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="honors" aria-labelledby="h-honors">
+                <h2 id="h-honors">Honors &amp; awards</h2>
+
+                <div class="honor row">
+                    <p class="row-label">2022–2026</p>
+                    <p class="row-body">
+                        Merit-based Tuition Waiver, BUBT<span class="honor-detail">
+                            — awarded every semester, including two full
+                            waivers</span
+                        >
                     </p>
-                    <span class="pill pub-wip">In progress</span>
                 </div>
-            </article> -->
 
-            <article class="pub">
-                <div class="pub-year">Undergrad Thesis</div>
-                <div>
-                    <h3 class="pub-title">
-                        Bangla Regional Dialect Detection and Translation using
-                        LLMs
-                    </h3>
-                    <p class="pub-venue">
-                        Final-year thesis at BUBT. Bangla has dozens of regional
-                        varieties and almost no NLP coverage — this work
-                        identifies the dialect, then translates it into standard
-                        Bangla.
+                <div class="honor row">
+                    <p class="row-label"></p>
+                    <p class="row-body">
+                        ICPC Tuition Waiver, BUBT<span class="honor-detail">
+                            — additional 40% waiver; team ranked 1st among
+                            junior intakes</span
+                        >
                     </p>
-                    <span class="pill pub-wip">In progress</span>
                 </div>
-            </article>
-        </section>
 
-        <section id="projects" class="wrap rv">
-            <p class="eyebrow">Projects</p>
-            <h2 class="sec-title">Things I have built</h2>
+                <div class="honor row">
+                    <p class="row-label">2021, 2023</p>
+                    <p class="row-body">
+                        ICPC Dhaka Regional Online Preliminary Contest<span
+                            class="honor-detail"
+                        >
+                            — participant</span
+                        >
+                    </p>
+                </div>
 
-            <div class="grid">
-                <a
-                    class="card"
-                    href="https://github.com/Dash-Analytic/DashAnalytics"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>Dash Analytics <span class="arw">↗</span></h3>
-                    <p>
+                <div class="honor row">
+                    <p class="row-label">2024</p>
+                    <p class="row-body">
+                        3rd place, Research Poster Presentation<span
+                            class="honor-detail"
+                        >
+                            — Brainstorming Week, BUBT</span
+                        >
+                    </p>
+                </div>
+
+                <div class="honor row">
+                    <p class="row-label">Oct 2025</p>
+                    <p class="row-body">
+                        ITEE Fundamental IT Engineer (FE) Examination,
+                        passed<span class="honor-detail">
+                            — Bangladesh Computer Council &amp; IPA, Japan</span
+                        >
+                    </p>
+                </div>
+            </section>
+
+            <section id="projects" aria-labelledby="h-projects">
+                <h2 id="h-projects">Projects</h2>
+
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/Dash-Analytic/DashAnalytics"
+                            target="_blank"
+                            rel="noopener"
+                            >Dash Analytics</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         A consumer data analytics platform with live dashboards,
                         predictive models, and customer behaviour breakdowns.
                     </p>
-                    <div class="stack">
-                        <span>Python</span><span>Django</span
-                        ><span>MongoDB</span><span>scikit-learn</span
-                        ><span>XGBoost</span>
-                    </div>
-                </a>
+                    <p class="project-stack">
+                        Python · Django · MongoDB · scikit-learn · XGBoost
+                    </p>
+                </div>
 
-                <a
-                    class="card"
-                    href="https://github.com/SdAm1n/taskoro"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>Taskoro <span class="arw">↗</span></h3>
-                    <p>
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/SdAm1n/taskoro"
+                            target="_blank"
+                            rel="noopener"
+                            >Taskoro</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         A task manager with reminders, search, and sorting by
                         date or priority. Sign-in through email, Google,
                         Facebook, or X.
                     </p>
-                    <div class="stack">
-                        <span>Flutter</span><span>Dart</span
-                        ><span>Firebase</span><span>Firestore</span>
-                    </div>
-                </a>
+                    <p class="project-stack">Flutter · Dart · Firebase · Firestore</p>
+                </div>
 
-                <!-- Credentia: update this href once you know the repo name -->
-                <a
-                    class="card"
-                    href="https://github.com/SdAm1n/Credentia-Winforms"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>Credentia <span class="arw">↗</span></h3>
-                    <p>
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/SdAm1n/Credentia-Winforms"
+                            target="_blank"
+                            rel="noopener"
+                            >Credentia</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         A desktop vault that keeps credentials encrypted on the
                         local machine, behind a deliberately plain interface.
                     </p>
-                    <div class="stack">
-                        <span>C#</span><span>WinForms</span
-                        ><span>Cryptography</span>
-                    </div>
-                </a>
+                    <p class="project-stack">C# · WinForms · Cryptography</p>
+                </div>
 
-                <a
-                    class="card"
-                    href="https://github.com/SdAm1n/3d-solar-system"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>3D Solar System <span class="arw">↗</span></h3>
-                    <p>
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/SdAm1n/3d-solar-system"
+                            target="_blank"
+                            rel="noopener"
+                            >3D Solar System</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         An orbiting solar system rendered from scratch, written
                         to learn the graphics pipeline rather than use an
                         engine.
                     </p>
-                    <div class="stack"><span>C++</span><span>OpenGL</span></div>
-                </a>
+                    <p class="project-stack">C++ · OpenGL</p>
+                </div>
 
-                <a
-                    class="card"
-                    href="https://github.com/SdAm1n/Face-Detector"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>Face Detector <span class="arw">↗</span></h3>
-                    <p>
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/SdAm1n/Face-Detector"
+                            target="_blank"
+                            rel="noopener"
+                            >Face Detector</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         Real-time face detection on a webcam feed, built
                         directly against the OpenCV C++ API.
                     </p>
-                    <div class="stack"><span>C++</span><span>OpenCV</span></div>
-                </a>
+                    <p class="project-stack">C++ · OpenCV</p>
+                </div>
 
-                <a
-                    class="card"
-                    href="https://github.com/SdAm1n/Ascii_Art"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    <h3>ASCII Art <span class="arw">↗</span></h3>
-                    <p>
+                <div class="project">
+                    <p class="project-name">
+                        <a
+                            href="https://github.com/SdAm1n/Ascii_Art"
+                            target="_blank"
+                            rel="noopener"
+                            >ASCII Art</a
+                        >
+                    </p>
+                    <p class="project-desc">
                         Turns images and video into character art by mapping
                         pixel luminance onto a density ramp.
                     </p>
-                    <div class="stack"><span>C++</span><span>OpenCV</span></div>
-                </a>
-            </div>
-        </section>
+                    <p class="project-stack">C++ · OpenCV</p>
+                </div>
+            </section>
 
-        <section id="toolkit" class="wrap rv">
-            <p class="eyebrow">Toolkit</p>
-            <h2 class="sec-title">What I work with</h2>
-
-            <div class="kit">
-                <div>
-                    <h4>Languages</h4>
-                    <p>Python · C · C++ · Java · C# · Bash</p>
-                </div>
-                <div>
-                    <h4>ML &amp; deep learning</h4>
-                    <p>
-                        PyTorch · TensorFlow · Scikit-Learn · OpenCV · XGBoost
-                    </p>
-                </div>
-                <div>
-                    <h4>LLM Tools</h4>
-                    <p>
-                        Hugging Face Transformers · LangChain · Ollama, Unsloth
-                    </p>
-                </div>
-                <div>
-                    <h4>Data</h4>
-                    <p>NumPy · Pandas · Matplotlib · Seaborn</p>
-                </div>
-                <div>
-                    <h4>Web</h4>
-                    <p>
-                        FastAPI · Django · React · JavaScript · HTML &amp; CSS
-                    </p>
-                </div>
-                <div>
-                    <h4>Databases</h4>
-                    <p>PostgreSQL · MySQL · SQLite · MongoDB</p>
-                </div>
-                <div>
-                    <h4>OS, Tools &amp; Environment</h4>
-                    <p>
-                        Linux (Ubuntu, Fedora, Arch) · Git · Docker · Postman ·
-                        LaTeX
-                    </p>
-                </div>
-                <div>
-                    <h4>IOT &amp; Hardware</h4>
-                    <p>Arduino · ESP · Raspberry Pi</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="wrap rv">
-            <p class="eyebrow">Education</p>
-            <h2 class="sec-title">Where I studied</h2>
-
-            <div class="edu-grid">
-                <div class="edu">
-                    <p class="edu-when">2022 – 2026</p>
-                    <h4>B.Sc. in Computer Science &amp; Engineering (CSE)</h4>
-                    <p>
-                        Bangladesh University of Business &amp; Technology
-                        (BUBT)
-                    </p>
-                    <p>Mirpur 2, Dhaka - 1216</p>
-                    <p class="score">CGPA 3.95 / 4.00</p>
-                </div>
-                <div class="edu">
-                    <p class="edu-when">2017</p>
-                    <h4>Higher Secondary Certificate (HSC)</h4>
-                    <p>Engineering University School &amp; College (EUSC)</p>
-                    <p>BUET Campus, Dhaka - 1000</p>
-                    <p class="score">GPA 5.00 / 5.00</p>
-                </div>
-                <div class="edu">
-                    <p class="edu-when">2015</p>
-                    <h4>Secondary School Certificate (SSC)</h4>
-                    <p>Ahmed Bawany Academy School &amp; College</p>
-                    <p>K.P Ghosh Street, Armanitola, Dhaka - 1100</p>
-                    <p class="score">GPA 5.00 / 5.00</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="achievements" class="wrap rv">
-            <p class="eyebrow">Achievements &amp; Certifications</p>
-            <h2 class="sec-title">What I've accomplished</h2>
-
-            <ul class="wins">
-                <li>
-                    ITEE Fundamental IT Engineer Examination
-                    <span
-                        >— Bangladesh Computer Council &amp; IPA Japan, Oct
-                        2025</span
-                    >
-                </li>
-                <li>
-                    ICPC Dhaka Regional online preliminary, 2021 &amp; 2023
-                    <span>— 6th in the university in 2023</span>
-                </li>
-                <li>
-                    11th place, BUBT Intra University Programming Contest
-                    <span>— 2023</span>
-                </li>
-                <li>
-                    3rd place, Research Poster Presentation
-                    <span>— Brainstorming Week 2024, BUBT</span>
-                </li>
-                <li>Merit-based scholarship <span>— BUBT</span></li>
-                <li>
-                    Python for Everybody &amp; Django for Everybody
-                    <span>— Coursera specializations</span>
-                </li>
-                <li>
-                    Digital Marketing
-                    <span
-                        >— BASIS Institute of Technology &amp; Management,
-                        2020</span
-                    >
-                </li>
-            </ul>
-        </section>
-
-        <section id="contact" class="wrap rv contact">
-            <p class="eyebrow">Contact</p>
-            <p class="contact-line">
-                Working on language, vision, or research?
-                <a href="mailto:sadikulaminsadman@gmail.com">Send me a note.</a>
-            </p>
-            <div class="actions">
-                <a class="btn primary" href="mailto:sadikulaminsadman@gmail.com"
-                    >sadikulaminsadman@gmail.com</a
-                >
-                <a class="btn" href="tel:+8801871213819">+880 1871 213819</a>
-            </div>
-        </section>
+            <section id="skills" aria-labelledby="h-skills">
+                <h2 id="h-skills">Skills</h2>
+                <dl>
+                    <div class="skill">
+                        <dt>NLP &amp; LLMs</dt>
+                        <dd>
+                            Hugging Face Transformers · PEFT (LoRA, QLoRA) ·
+                            bitsandbytes · Unsloth · TRL · vLLM ·
+                            sentence-transformers · FAISS · LangChain · Ollama ·
+                            SacreBLEU
+                        </dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Machine Learning</dt>
+                        <dd>PyTorch · TensorFlow · Scikit-Learn · XGBoost</dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Programming</dt>
+                        <dd>Python · C · C++ · Java · C# · Bash</dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Data</dt>
+                        <dd>NumPy · Pandas · Matplotlib · Seaborn</dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Web</dt>
+                        <dd>Django · FastAPI · ReactJS · Flutter</dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Databases</dt>
+                        <dd>PostgreSQL · MySQL · MongoDB</dd>
+                    </div>
+                    <div class="skill">
+                        <dt>Tools</dt>
+                        <dd>Git · Docker · Linux · LaTeX</dd>
+                    </div>
+                </dl>
+            </section>
+        </main>
 
         <footer class="wrap">
-            <span>Dhaka, Bangladesh</span>
-            <span class="foot-links">
-                <a
-                    href="https://github.com/SdAm1n"
-                    target="_blank"
-                    rel="noopener"
-                    >GitHub</a
-                >
-                ·
-                <a
-                    href="https://www.linkedin.com/in/sdam1n/"
-                    target="_blank"
-                    rel="noopener"
-                    >LinkedIn</a
-                >
-                ·
-                <a
-                    href="https://scholar.google.com/citations?user=SfrBkN4AAAAJ&amp;hl=en"
-                    target="_blank"
-                    rel="noopener"
-                    >Google Scholar</a
-                >
-                ·
-                <a href="mailto:sadikulaminsadman@gmail.com">Email</a>
-            </span>
+            <span
+                >Dhaka, Bangladesh ·
+                <a href="tel:+8801871213819">+880 1871 213819</a></span
+            >
             <span>© <span id="yr">2026</span> Md. Sadikul Amin Sadman</span>
         </footer>
 
         <script>
-            document.getElementById("yr").textContent =
-                new Date().getFullYear();
+            (function () {
+                document.getElementById("yr").textContent = new Date().getFullYear();
 
-            // stagger the token reveal
-            document.querySelectorAll("#tokens li").forEach(function (t, i) {
-                t.style.animationDelay = 0.28 + i * 0.055 + "s";
-            });
+                var root = document.documentElement;
+                var btn = document.getElementById("theme-toggle");
 
-            // reveal sections as they enter the viewport
-            var io = new IntersectionObserver(
-                function (entries) {
-                    entries.forEach(function (e) {
-                        if (e.isIntersecting) {
-                            e.target.classList.add("in");
-                            io.unobserve(e.target);
-                        }
-                    });
-                },
-                { threshold: 0.08, rootMargin: "0px 0px -60px 0px" },
-            );
+                function label() {
+                    var dark = root.getAttribute("data-theme") === "dark";
+                    btn.setAttribute(
+                        "aria-label",
+                        dark ? "Switch to light mode" : "Switch to dark mode",
+                    );
+                }
+                label();
 
-            document.querySelectorAll(".rv").forEach(function (el) {
-                io.observe(el);
-            });
+                btn.addEventListener("click", function () {
+                    var next =
+                        root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+                    root.setAttribute("data-theme", next);
+                    try {
+                        localStorage.setItem("theme", next);
+                    } catch (e) {}
+                    label();
+                });
+            })();
         </script>
     </body>
 </html>
